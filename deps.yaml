@@ -1,0 +1,31 @@
+# hermes-omni-plugin dependencies
+# This file declares runtime and development dependencies for the plugin.
+
+name: hermes-omni-plugin
+version: 0.1.0
+
+# Runtime dependencies
+# Note: This plugin has no required Python dependencies beyond the standard library.
+# It communicates with the OMNI CLI binary which must be installed separately.
+runtime:
+  python: ">=3.10"
+  system:
+    - omni CLI binary (install via: brew install fajarhide/tap/omni or curl -fsSL omni.weekndlabs.com/install | bash)
+
+# Development dependencies
+dev:
+  pytest: "^8.0"
+  pytest-cov: "^4.1"
+  build: "^1.0"
+  twine: "^4.0"
+  setuptools: ">=69"
+
+# Test dependencies
+test:
+  pytest: "^8.0"
+  pytest-mock: "^3.12"
+
+# Optional runtime dependencies for specific features
+optional:
+  # These are not required but may be used for extended functionality
+  # No additional Python packages required
